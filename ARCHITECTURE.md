@@ -84,7 +84,7 @@ graph TB
         Main -->|SessionUpdate| App["ToadApp"]
     end
 
-    subgraph "Reactive State (Downward Binding)"
+    subgraph "Reactive State (Downward Binding)” 
         App -->|"data_bind(column, scrollbar)"| Main
         Main -->|"reactive props"| Conv
     end
